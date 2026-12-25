@@ -7,7 +7,6 @@
 | Tool | What it does |
 |---|---|
 | [Real Size AR](https://nimageran.github.io/my-production-engineering-toolbox/real-size-ar/) | See a 3D part (GLB or STP) in your room at real size |
-| [Dimension Converter](https://nimageran.github.io/my-production-engineering-toolbox/unit-converter/) | Length, weight and wire gauge |
 | [Tolerance Checker](https://nimageran.github.io/my-production-engineering-toolbox/tolerance-checker/) | Check a measured size against its tolerance (inch) |
 | [Process Route Explorer](https://nimageran.github.io/my-production-engineering-toolbox/process-route-explorer/) | Load an MBOM and trace a part through its process |
 | [Secure OCR](https://nimageran.github.io/my-production-engineering-toolbox/myOCR/) | Get the text out of a scanned PDF |
@@ -24,5 +23,4 @@
 
 ---
 
-https://nimageran.github.io/my-production-engineering-toolbox/unit-converter/
 <img width="865" height="62" alt="image" src="https://github.com/user-attachments/assets/412bd72f-acdd-4fc3-bb40-6454b31a052e" />
