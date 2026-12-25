@@ -9,7 +9,6 @@
 | [Real Size AR](https://nimageran.github.io/my-production-engineering-toolbox/real-size-ar/) | See a 3D part (GLB or STP) in your room at real size |
 | [Tolerance Checker](https://nimageran.github.io/my-production-engineering-toolbox/tolerance-checker/) | Check a measured size against its tolerance (inch) |
 | [Secure OCR](https://nimageran.github.io/my-production-engineering-toolbox/myOCR/) | Get the text out of a scanned PDF |
-| [Text Reflow](https://nimageran.github.io/my-production-engineering-toolbox/text_formatter/) | Clean up line breaks in copied text |
 
 ---
 
