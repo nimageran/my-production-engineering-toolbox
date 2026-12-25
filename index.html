@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>My Engineering Tools</title><meta name="description" content="Small engineering tools that run in the browser, by Nima Geran Malek.">
+<style>
+:root{--bg:#fff;--ink:#17222d;--soft:#566472;--line:#ccd5dd;--main:#0b4a8f;--press:#eef3f7;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#14181d;--ink:#eef2f5;--soft:#a5b1bc;--line:#39444f;--main:#6db1f5;--press:#1f262d;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:640px;margin:auto;padding:calc(20px + env(safe-area-inset-top)) 16px calc(28px + env(safe-area-inset-bottom))}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}h1+p{margin:0 0 20px;color:var(--soft)}h2{font-size:15px;color:var(--soft);margin:24px 0 4px;font-weight:600}
+ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}li{border-bottom:1px solid var(--line)}
+a{display:block;padding:14px 4px;min-height:64px;color:inherit;text-decoration:none}a:hover,a:active{background:var(--press)}a:focus-visible{outline:3px solid #f0a020;outline-offset:-3px}
+b{display:block;color:var(--main);font-size:18px}span{color:var(--soft);font-size:15px}
+</style></head><body><main>
+<h1>My Engineering Tools</h1><p>Tap a tool to open it.</p>
+<h2>3D and parts</h2><ul>
+<li><a href="real-size-ar/"><b>Real Size AR</b><span>See a 3D part in your room at real size</span></a></li>
+<li><a href="https://nimageran.github.io/inventor-part-viewer/"><b>3D Model and MBOM Viewer</b><span>Open an Inventor model with its parts list</span></a></li>
+</ul>
+<h2>Shop floor</h2><ul>
+<li><a href="https://nimageran.github.io/shop-converter/"><b>Bench Converter</b><span>Units and shop calculations</span></a></li>
+<li><a href="unit-converter/"><b>Dimension Converter</b><span>Length, weight and wire gauge</span></a></li>
+<li><a href="tolerance-checker/"><b>Tolerance Checker</b><span>Check a measured size against its tolerance (inch)</span></a></li>
+<li><a href="process-route-explorer/"><b>Process Route Explorer</b><span>Load an MBOM and trace a part through its process</span></a></li>
+</ul>
+<h2>Text and reading</h2><ul>
+<li><a href="https://nimageran.github.io/avaa/"><b>Avaa</b><span>Listen to any text, PDF or Word file</span></a></li>
+<li><a href="myOCR/"><b>Secure OCR</b><span>Get the text out of a scanned PDF</span></a></li>
+<li><a href="text_formatter/"><b>Text Reflow</b><span>Clean up line breaks in copied text</span></a></li>
+</ul></main></body></html>
