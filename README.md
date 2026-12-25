@@ -1,6 +1,6 @@
 # My Production Engineering Toolbox
 
-**Open the front page with all tools:** https://nimageran.github.io/my-production-engineering-toolbox/
+**Open the front page:** https://nimageran.github.io/my-production-engineering-toolbox/
 
 ## Tools in this repo
 
@@ -10,14 +10,6 @@
 | [Tolerance Checker](https://nimageran.github.io/my-production-engineering-toolbox/tolerance-checker/) | Check a measured size against its tolerance (inch) |
 | [Secure OCR](https://nimageran.github.io/my-production-engineering-toolbox/myOCR/) | Get the text out of a scanned PDF |
 | [Text Reflow](https://nimageran.github.io/my-production-engineering-toolbox/text_formatter/) | Clean up line breaks in copied text |
-
-## Tools in their own repos
-
-| Tool | What it does |
-|---|---|
-| [Avaa](https://nimageran.github.io/avaa/) | Listen to any text, PDF or Word file |
-| [Bench Converter](https://nimageran.github.io/shop-converter/) | Units and shop calculations |
-| [3D Model and MBOM Viewer](https://nimageran.github.io/inventor-part-viewer/) | Open an Inventor model with its parts list |
 
 ---
 
